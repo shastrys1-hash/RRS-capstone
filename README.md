@@ -1,0 +1,2 @@
+# Airtel Customer Experience Analytics Capstone
+End-to-end customer care and retention analytics project covering data generation, SQLite feature engineering, statistical testing, churn modeling, and a grounded care assistant.
