@@ -1,0 +1,5 @@
+method,parameter,count
+iqr,1.0,254
+iqr,1.5,160
+iqr,3.0,34
+z_score,3.0,64

@@ -1,0 +1,4 @@
+method,n,mean_error,city_tvd
+srs,400,0.489563,0.06323
+stratified,399,1.355488,0.002403
+convenience,400,2.936063,0.827606
